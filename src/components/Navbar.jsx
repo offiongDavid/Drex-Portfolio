@@ -5,7 +5,7 @@ import { FiArrowUpRight } from "react-icons/fi";
 import { AnimatePresence, motion } from "framer-motion";
 
 const RESUME_URL =
-  "https://drive.google.com/file/d/1b9fi74WMmReP1VlNR_ZvVEhSf3SUdrQj/view?usp=sharing";
+  "https://drive.google.com/file/d/1M7TmZ5ED9tTcxpetkRNrsWfYgZIWE0Jf/view?usp=sharing";
 
 const navItems = [
   { label: "About", href: "#about" },

@@ -93,7 +93,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="https://drive.google.com/file/d/1b9fi74WMmReP1VlNR_ZvVEhSf3SUdrQj/view?usp=sharing"
+              href="https://drive.google.com/file/d/1M7TmZ5ED9tTcxpetkRNrsWfYgZIWE0Jf/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center
